@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Message</title>
+</head>
+
+<body>
+
+<a href="#" onclick="afficherMessage()">📩 Voir le message</a>
+
+<div id="messageBox" style="display:none; margin-top:10px;">
+  <p><strong>Message :</strong><br>
+  Salut 👋 voici mon message complet.</p>
+
+  <textarea id="reponse" placeholder="Ta réponse ici"></textarea><br><br>
+  <button onclick="envoyerReponse()">Répondre</button>
+</div>
+
+<script>
+function afficherMessage() {
+  document.getElementById("messageBox").style.display = "block";
+}
+
+function envoyerReponse() {
+  let texte = document.getElementById("reponse").value;
+  alert("Ta réponse : " + texte);
+}
+</script>
+
+</body>
+  </html>
